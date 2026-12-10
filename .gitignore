@@ -1,0 +1,38 @@
+# ==========================================
+# .gitignore - AC Microgrid AOTG-Net Project
+# ==========================================
+
+# --- Too large for GitHub (100 MB per-file limit) / duplicates of folders ---
+Microgrid_Fault_Results.zip
+ALL MATLAB WAVEFORMS.zip
+
+# --- Unpublished manuscript and draft paper text (add after publication) ---
+INSTCon_2026_PID_1345.docx
+Data-Driven AC Microgrid Protection_ Introduction Draft, Model Audit, and IEEE Submission Plan.pdf
+
+# --- Third-party copyrighted documents (cited in README instead) ---
+IEEE PAPER Id 981.docx
+Data_Driven_Protection_Strategy_For_AC_Microgrid_Using_Bidirectional_LSTM_Networks.pdf
+ICEFEET_2026_MSW_Conference-Paper_template-A4 (3).docx
+
+# --- Local helper script ---
+SETUP_GITHUB.bat
+PUSH_IN_BATCHES.bat
+CLAUDE_CODE_PROMPT.md
+CLAUDE_CODE_DELETE_AND_RECREATE.md
+CLAUDE_CODE_DELETE_AND_RECREATE.md
+
+# --- Office lock files / OS clutter ---
+~$*
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Python / MATLAB auto-generated ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.asv
+slprj/
