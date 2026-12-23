@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+  📄 <b>Paper:</b> <i>An Adaptive Operating Mode Aware Temporal Graph Network Based Approach for Intelligent AC Microgrid Protection</i><br>
+  Submitted to the 2027 IEEE 3rd International Conference on Green Industrial Electronics and Sustainable Technologies (GIEST 2027), Paper ID 551 · under review
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Accuracy-98.92%25-2ea44f?style=for-the-badge" alt="Accuracy 98.92%">
   <img src="https://img.shields.io/badge/Macro--F1-98.47%25-1f6feb?style=for-the-badge" alt="Macro-F1 98.47%">
   <img src="https://img.shields.io/badge/Validation-10--fold%20leakage--controlled-8250df?style=for-the-badge" alt="10-fold leakage-controlled CV">
@@ -15,6 +20,7 @@
   <img src="https://img.shields.io/badge/Python-PyTorch-ee4c2c?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
   <img src="https://img.shields.io/badge/scikit--learn-baselines-f7931e?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Status-Completed%20(B.Tech%20Major%20Project)-success?style=flat-square" alt="Completed">
+  <img src="https://img.shields.io/badge/Paper-Submitted%20to%20IEEE%20GIEST%202027-blue?style=flat-square" alt="Paper submitted to IEEE GIEST 2027">
 </p>
 
 <p align="center">
@@ -66,7 +72,7 @@ Conventional overcurrent relays use fixed thresholds. In a microgrid with distri
 | DG3 | 0.42 MVA wind at Bus 6 |
 | Lines | Lines 1–4 and 6: 2.0 km each; Line G: 1.0 km |
 | Breakers | CB1 (grid), CB2, CB3 (tie, Bus 5 ↔ Bus 6), CB4 (DG1) |
-| Fault | At **Bus 4**, fault resistance **R<sub>f</sub> = 10 Ω**, ON at t = 1.0 s, OFF at t = 3.0 s |
+| Fault | At **Bus 4**, fault resistance **R<sub>f</sub> = 10 Ω**, fault interval t ≈ 2.5–2.7 s |
 | Sampling | **4 kHz**; FFT block at 50 Hz for sequence components |
 
 The eight PDF reports (`Report1` … `Report8`) document every PSCAD subsystem: grid connection, middle network, lower row and tie breaker, generators/exciters/governors/wind, DG1 interconnection, measurement and FFT blocks, the fault block, and the machine-learning stage.
@@ -298,11 +304,12 @@ Requires PSCAD/EMTDC, MATLAB (Signal Processing Toolbox for `vmd`), and Python w
 
 ## 👥 Authors
 
-| Name | Role |
-|---|---|
-| **Sanjana Kumari** | B.Tech, Electrical Engineering, KIIT University |
-| **Ankit Raj** | B.Tech, Electrical Engineering, KIIT University |
-| **Prof. Tapaswini Biswal** | Supervisor, School of Electrical Engineering, KIIT University |
+| Name | Role | GitHub |
+|---|---|---|
+| **Sanjana Kumari** | B.Tech, Electrical Engineering, KIIT University · built the PSCAD/EMTDC microgrid model | [@sk150905](https://github.com/sk150905) |
+| **Ankit Raj** | B.Tech, Electrical Engineering, KIIT University · signal processing, AOTG-Net and evaluation | [@AR0714](https://github.com/AR0714) |
+| **Prof. Tapaswini Biswal** | Supervisor, School of Electrical Engineering, KIIT University | — |
+| **Sanhita Mishra** | Co-author, School of Electrical Engineering, KIIT University | — |
 
 B.Tech Major Project, School of Electrical Engineering, KIIT University, Bhubaneswar.
 
