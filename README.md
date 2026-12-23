@@ -71,6 +71,10 @@ Conventional overcurrent relays use fixed thresholds. In a microgrid with distri
 
 The eight PDF reports (`Report1` … `Report8`) document every PSCAD subsystem: grid connection, middle network, lower row and tie breaker, generators/exciters/governors/wind, DG1 interconnection, measurement and FFT blocks, the fault block, and the machine-learning stage.
 
+### PSCAD/EMTDC model (built by Sanjana Kumari)
+
+I built the complete microgrid model in PSCAD/EMTDC block by block, placing every component from the PSCAD master library: the 69 kV utility source, transformers T1, T2 and T3, circuit breakers CB1 to CB4, the 2.0 km and 1.0 km feeders, the two hydro generators with their exciters and governors, the wind unit, the FFT and sequence-component measurement blocks, and the fault block at Bus 4. I then ran the simulations for all eight phase-specific faults and the no-fault case, sampling at 4 kHz, to produce the labelled waveforms this project is built on. Reports 1 to 8 in this repository walk through each subsystem of the model.
+
 ---
 
 ## 🧭 Pipeline
